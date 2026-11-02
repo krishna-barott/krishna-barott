@@ -1,5 +1,5 @@
 ## Hi there 👋
-# 💫 About Me:
+#  About Me:
 Student at VIT Bhopal University 
 </br>
 Goal is to Innovate and Develop some crazzyy projects....
